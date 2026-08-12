@@ -1,0 +1,6 @@
+{
+  "name": "NameAtlas",
+  "description": "Global Identity & Name Discovery Engine - Explore names, meanings, origins, cultural background, and generate personalized name ideas with AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
